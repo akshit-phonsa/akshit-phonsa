@@ -107,6 +107,10 @@
   - Spring Boot Fundamentals
   - Spring Boot Expert
   - DBMS Complete Package
+  - Github Copilot(GH-300)
+  - Claude Certified Developer - Foundation
+  - AWS Academy Graduate - Introduction to Cloud Semester 1
+  - Build with Gemini
 
 ---
 
